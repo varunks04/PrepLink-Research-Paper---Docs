@@ -82,7 +82,7 @@ The end result is a placement process that works better for students seeking opp
 
 ## Learn More
 
-📂 **Explore the Code**: [GitHub Repository](https://github.com/varunks04/PrepLink)  
+📂 **Explore the Code**: [GitHub Repository](https://github.com/varunks04/PrepLink-Research-Paper---Docs)  
 📄 **Read Our Research**: [PREPLINK Research Paper](https://github.com/varunks04/PrepLink-Research-Paper---Docs/blob/main/PREPLINK__Research_paper.pdf)
 
 ---
